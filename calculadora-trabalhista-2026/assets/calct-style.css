@@ -1,0 +1,785 @@
+/* =====================================================================
+   Calculadora Trabalhista 2026 — CSS Completo
+   Inclui: homepage, calculadoras, tabelas
+   Compatível com Astra, GeneratePress, OceanWP, Kadence
+   ===================================================================== */
+
+/* ── RESET INTERNO ─────────────────────────────────────────────── */
+.calct-hp *, .calct-wrap *, .calct-tabelas * {
+  box-sizing: border-box;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   HOMEPAGE — [calct_homepage]
+   ══════════════════════════════════════════════════════════════════ */
+
+.calct-hp {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  margin: 0 -9999px; /* break out of narrow content column */
+  padding: 0 9999px;
+  background: #f8fafc;
+}
+
+/* Hero */
+.calct-hero {
+  background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 100%);
+  padding: 4rem 2rem 3.5rem;
+  text-align: center;
+  color: #fff;
+  margin: 0 -9999px;
+  padding-left: 9999px;
+  padding-right: 9999px;
+}
+
+.calct-hero-title {
+  font-size: clamp(1.6rem, 4vw, 2.3rem) !important;
+  font-weight: 700 !important;
+  color: #fff !important;
+  margin: 0 0 .75rem !important;
+  padding: 0 !important;
+  line-height: 1.25 !important;
+  border: none !important;
+}
+
+.calct-hero-sub {
+  font-size: 1rem;
+  color: rgba(255,255,255,.88);
+  margin: 0 0 2rem;
+  line-height: 1.6;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.calct-hero-btns {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 1.75rem;
+}
+
+.calct-btn-white {
+  background: #fff;
+  color: #1d4ed8 !important;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none !important;
+  display: inline-block;
+  transition: background .15s;
+}
+.calct-btn-white:hover { background: #eff6ff; color: #1d4ed8 !important; }
+
+.calct-btn-outline {
+  background: transparent;
+  color: #fff !important;
+  border: 1.5px solid rgba(255,255,255,.65);
+  padding: 12px 26px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none !important;
+  display: inline-block;
+  transition: background .15s;
+}
+.calct-btn-outline:hover { background: rgba(255,255,255,.12); color: #fff !important; }
+
+.calct-hero-badges {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.calct-hero-badges span {
+  font-size: 12px;
+  background: rgba(255,255,255,.15);
+  border: 1px solid rgba(255,255,255,.25);
+  padding: 4px 14px;
+  border-radius: 20px;
+  color: #e0f2fe;
+}
+
+/* Seções internas da homepage */
+.calct-hp-section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2.5rem 1rem;
+}
+
+.calct-hp-title {
+  font-size: 1.25rem !important;
+  font-weight: 700 !important;
+  color: #1e293b !important;
+  margin: 0 0 .25rem !important;
+  padding: 0 !important;
+  border: none !important;
+}
+
+.calct-hp-sub {
+  font-size: 13px;
+  color: #64748b;
+  margin: 0 0 1.5rem;
+}
+
+/* Grid de cards de calculadoras */
+.calct-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+}
+
+.calct-feat-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.25rem;
+  text-decoration: none !important;
+  display: block;
+  transition: border-color .15s, box-shadow .15s;
+  color: inherit !important;
+}
+.calct-feat-card:hover {
+  border-color: #3b82f6;
+  box-shadow: 0 4px 14px rgba(59,130,246,.12);
+  text-decoration: none !important;
+}
+
+.calct-feat-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: #eff6ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: .875rem;
+  color: #1d4ed8;
+}
+.calct-feat-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.calct-feat-card h3 {
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  color: #1e293b !important;
+  margin: 0 0 5px !important;
+  padding: 0 !important;
+  border: none !important;
+  line-height: 1.3 !important;
+}
+.calct-feat-card p {
+  font-size: 12px;
+  color: #64748b;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Grid de artigos */
+.calct-articles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+.calct-article-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.25rem;
+  text-decoration: none !important;
+  display: block;
+  transition: border-color .15s, box-shadow .15s;
+  color: inherit !important;
+}
+.calct-article-card:hover {
+  border-color: #94a3b8;
+  box-shadow: 0 4px 12px rgba(0,0,0,.07);
+  text-decoration: none !important;
+}
+
+.calct-article-tag {
+  font-size: 11px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  padding: 3px 10px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: .625rem;
+  font-weight: 600;
+}
+
+.calct-article-card h3 {
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  color: #1e293b !important;
+  margin: 0 0 .5rem !important;
+  padding: 0 !important;
+  border: none !important;
+  line-height: 1.45 !important;
+}
+.calct-article-card p {
+  font-size: 12px;
+  color: #64748b;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   CALCULADORAS — shortcodes individuais
+   ══════════════════════════════════════════════════════════════════ */
+
+.calct-wrap {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 2rem;
+  margin: 1.5rem 0 2rem;
+  max-width: 800px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.04);
+}
+
+.calct-header { margin-bottom: 1.5rem; }
+
+.calct-title {
+  font-size: 1.3rem !important;
+  font-weight: 700 !important;
+  color: #1e293b !important;
+  margin: 0 0 .5rem !important;
+  padding: 0 !important;
+  border: none !important;
+  line-height: 1.3 !important;
+}
+
+.calct-desc {
+  font-size: 13px;
+  color: #64748b;
+  margin: 0;
+  line-height: 1.55;
+}
+
+.calct-isencao-badge {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  padding: .625rem 1rem;
+  font-size: 13px;
+  color: #15803d;
+  margin-bottom: 1.25rem;
+  font-weight: 500;
+}
+
+.calct-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.calct-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.calct-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.calct-field label {
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  color: #475569 !important;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  margin: 0 !important;
+}
+
+.calct-field input,
+.calct-field select {
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: #1e293b;
+  font-size: 14px;
+  width: 100%;
+  transition: border-color .15s, background .15s, box-shadow .15s;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.calct-field input:focus,
+.calct-field select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(59,130,246,.1);
+}
+
+.calct-field select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right .75rem center;
+  background-size: 16px;
+  padding-right: 2.5rem;
+}
+
+.calct-btn-calc {
+  width: 100%;
+  height: 46px;
+  background: #1d4ed8;
+  color: #fff !important;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: .5rem;
+  transition: background .15s, transform .1s;
+  font-family: inherit;
+}
+.calct-btn-calc:hover { background: #1e40af; }
+.calct-btn-calc:active { transform: scale(.99); }
+
+/* Resultado */
+.calct-result {
+  margin-top: 1.75rem;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 1.75rem;
+}
+
+.calct-result-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin-bottom: 1.25rem;
+}
+
+.calct-result-card {
+  background: #f1f5f9;
+  border-radius: 10px;
+  padding: .875rem 1rem;
+}
+.calct-result-card .r-label {
+  font-size: 11px;
+  color: #64748b;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  margin-bottom: 4px;
+}
+.calct-result-card .r-value {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1e293b;
+  line-height: 1.2;
+}
+.calct-result-card.highlight .r-value { color: #1d4ed8; }
+.calct-result-card.green .r-value    { color: #15803d; }
+.calct-result-card.red .r-value      { color: #b91c1c; }
+
+/* Breakdown */
+.calct-breakdown {
+  background: #f8fafc;
+  border: 1px solid #e9edf2;
+  border-radius: 10px;
+  padding: 1.125rem 1.25rem;
+}
+.calct-breakdown h4 {
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  color: #64748b !important;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  margin: 0 0 .875rem !important;
+  padding: 0 !important;
+  border: none !important;
+}
+.calct-bd-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  padding: .375rem 0;
+  border-bottom: 1px solid #f1f5f9;
+  color: #334155;
+}
+.calct-bd-row:last-child {
+  border-bottom: none;
+  font-weight: 700;
+  font-size: 14px;
+  padding-top: 8px;
+  margin-top: 4px;
+}
+.calct-bd-row .pos { color: #15803d; font-weight: 600; }
+.calct-bd-row .neg { color: #b91c1c; font-weight: 600; }
+
+.calct-notice {
+  margin-top: 12px;
+  padding: .75rem 1rem;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #15803d;
+  line-height: 1.5;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   TABELAS — [calct_tabelas]
+   ══════════════════════════════════════════════════════════════════ */
+
+.calct-tabelas { max-width: 100%; }
+
+.calct-table-title {
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+  color: #1e293b !important;
+  margin: 0 0 1rem !important;
+  padding: 0 !important;
+  border: none !important;
+}
+
+.calct-table-wrap { overflow-x: auto; }
+
+.calct-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.calct-table thead tr { background: #f1f5f9; }
+.calct-table th {
+  text-align: left;
+  padding: 9px 12px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  border-bottom: 2px solid #e2e8f0;
+}
+.calct-table td {
+  padding: 9px 12px;
+  color: #334155;
+  border-bottom: 1px solid #f1f5f9;
+}
+.calct-table tbody tr:hover td { background: #f8fafc; }
+.calct-table .calct-table-total td {
+  font-weight: 700;
+  background: #eff6ff;
+  color: #1e293b;
+}
+.calct-table-note {
+  font-size: 12px;
+  color: #64748b;
+  margin-top: .5rem;
+  margin-bottom: 0;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   RESPONSIVO
+   ══════════════════════════════════════════════════════════════════ */
+
+@media (max-width: 640px) {
+  .calct-hero { padding: 2.5rem 1rem 2rem; }
+  .calct-hero-title { font-size: 1.5rem !important; }
+  .calct-cards-grid { grid-template-columns: 1fr 1fr; }
+  .calct-articles-grid { grid-template-columns: 1fr; }
+  .calct-row { grid-template-columns: 1fr; }
+  .calct-wrap { padding: 1.25rem; }
+  .calct-result-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 400px) {
+  .calct-cards-grid { grid-template-columns: 1fr; }
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   ABAS — [calct_todas]
+   ══════════════════════════════════════════════════════════════════ */
+
+.calct-todas-wrap {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.calct-todas-header {
+  margin-bottom: 1.5rem;
+}
+
+.calct-todas-titulo {
+  font-size: 1.35rem !important;
+  font-weight: 700 !important;
+  color: #1e293b !important;
+  margin: 0 0 .25rem !important;
+  padding: 0 !important;
+  border: none !important;
+}
+
+.calct-todas-sub {
+  font-size: 13px;
+  color: #64748b;
+  margin: 0;
+}
+
+/* Barra de abas */
+.calct-abas {
+  display: flex;
+  gap: 0;
+  border-bottom: 2px solid #e2e8f0;
+  margin-bottom: 1.5rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.calct-abas::-webkit-scrollbar { display: none; }
+
+.calct-aba {
+  background: none !important;
+  border: none !important;
+  padding: 12px 18px !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  color: #475569 !important;
+  cursor: pointer !important;
+  white-space: nowrap !important;
+  font-family: inherit !important;
+  transition: color .15s, box-shadow .15s !important;
+  outline: none !important;
+  border-radius: 0 !important; /* remove bordas arredondadas se houver */
+  box-shadow: inset 0 -2px 0 0 transparent !important;
+}
+button.calct-aba:hover,
+button.calct-aba:focus {
+  color: #1d4ed8 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: inset 0 -2px 0 0 #1d4ed8 !important;
+}
+button.calct-aba.ativa {
+  color: #1d4ed8 !important;
+  font-weight: 600 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: inset 0 -2px 0 0 #1d4ed8 !important;
+}
+
+
+/* Painéis — herdam o estilo .calct-wrap, mas sem margin extra */
+.calct-painel.calct-wrap {
+  margin-top: 0;
+  margin-bottom: 0;
+  border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+  .calct-aba { padding: 10px 12px; font-size: 12px; }
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   BLOG — [calct_blog]
+   ══════════════════════════════════════════════════════════════════ */
+
+.calct-blog-wrap {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.calct-blog-header {
+  margin-bottom: 1.75rem;
+}
+
+.calct-blog-titulo {
+  font-size: 1.5rem !important;
+  font-weight: 700 !important;
+  color: #1e293b !important;
+  margin: 0 0 .25rem !important;
+  padding: 0 !important;
+  border: none !important;
+  line-height: 1.25 !important;
+}
+
+.calct-blog-sub {
+  font-size: 13px;
+  color: #64748b;
+  margin: 0;
+}
+
+.calct-blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.calct-blog-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.375rem 1.25rem 1.25rem;
+  text-decoration: none !important;
+  display: block;
+  transition: border-color .15s, box-shadow .15s;
+  color: inherit !important;
+}
+.calct-blog-card:hover {
+  border-color: #94a3b8;
+  box-shadow: 0 4px 14px rgba(0,0,0,.08);
+  text-decoration: none !important;
+}
+
+.calct-blog-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+  margin-bottom: .75rem;
+  /* cor padrão */
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+/* Tags por categoria */
+.calct-blog-tag.tag-rescisao    { background: #fef3c7; color: #92400e; }
+.calct-blog-tag.tag-ferias      { background: #d1fae5; color: #065f46; }
+.calct-blog-tag.tag-fgts        { background: #ede9fe; color: #5b21b6; }
+.calct-blog-tag.tag-salario     { background: #dbeafe; color: #1e40af; }
+.calct-blog-tag.tag-inss        { background: #dbeafe; color: #1e40af; }
+.calct-blog-tag.tag-beneficios  { background: #fce7f3; color: #9d174d; }
+.calct-blog-tag.tag-adicionais  { background: #ffedd5; color: #9a3412; }
+.calct-blog-tag.tag-jornada     { background: #ecfdf5; color: #065f46; }
+.calct-blog-tag.tag-aviso       { background: #f3e8ff; color: #6b21a8; }
+.calct-blog-tag.tag-horas       { background: #fff7ed; color: #9a3412; }
+.calct-blog-tag.tag-decimo      { background: #f0fdf4; color: #15803d; }
+
+.calct-blog-card h3 {
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  color: #1e293b !important;
+  margin: 0 0 .625rem !important;
+  padding: 0 !important;
+  border: none !important;
+  line-height: 1.45 !important;
+}
+
+.calct-blog-card p {
+  font-size: 13px;
+  color: #64748b;
+  margin: 0;
+  line-height: 1.55;
+}
+
+@media (max-width: 768px) {
+  .calct-blog-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .calct-blog-grid { grid-template-columns: 1fr; }
+}
+
+/* ── SINGLE POST — LAYOUT DA IMAGEM ───────────────────────────── */
+
+.single-post .site-content {
+    background: #ffffff !important;
+}
+
+.single-post article .entry-content p {
+    color: #334155 !important;
+    font-size: 16px !important;
+    line-height: 1.7 !important;
+}
+
+.single-post article .entry-content h2,
+.single-post article .entry-content h3 {
+    color: #1e293b !important;
+    margin-top: 2rem !important;
+}
+
+.single-post .calct-blog-single-header h2 {
+    color: #1e293b !important;
+}
+
+.calct-blog-single-header {
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.calct-single-top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.calct-back:hover {
+    text-decoration: underline !important;
+}
+
+.calct-single-title {
+    letter-spacing: -0.02em !important;
+}
+
+/* CTA Box — Estilo Premium da Imagem */
+.calct-cta-box {
+    background: #f0f7ff;
+    border: 1px solid #e0ecfe;
+    border-radius: 12px;
+    padding: 2.5rem;
+    margin: 3rem 0;
+    text-align: left;
+}
+
+.calct-cta-box p {
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    color: #1e40af !important;
+    margin-bottom: 1.5rem !important;
+    line-height: 1.5 !important;
+}
+
+.calct-cta-btn {
+    background: #1d4ed8;
+    color: #ffffff !important;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none !important;
+    display: inline-block;
+    transition: background 0.2s;
+    box-shadow: 0 4px 6px -1px rgba(29, 78, 216, 0.1);
+}
+
+.calct-cta-btn:hover {
+    background: #1e40af;
+}
+
+/* Footer Escuro */
+.calct-footer {
+    background: #0f172a;
+    color: rgba(255,255,255,0.4);
+    padding: 3rem 5%;
+    text-align: center;
+    font-size: 12px;
+    margin-top: 5rem;
+    border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+.calct-footer-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+#calct-header-fix {
+    /* Complemento para o PHP */
+}

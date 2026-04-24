@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- 
+  CALCULADORA TRABALHISTA 2026 — 16 Artigos para Importação WordPress
+  Como importar: Ferramentas > Importar > WordPress > Escolher arquivo > Fazer upload
+-->
+<rss version="2.0"
+  xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+  <title>Calculadora Trabalhista 2026</title>
+  <link>https://seusite.com.br</link>
+  <description>Calculadoras trabalhistas com INSS e IRPF 2026</description>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>https://seusite.com.br</wp:base_site_url>
+  <wp:base_blog_url>https://seusite.com.br</wp:base_blog_url>
+
+  <wp:category>
+    <wp:term_id>1</wp:term_id>
+    <wp:category_nicename>rescisao</wp:category_nicename>
+    <wp:category_parent></wp:category_parent>
+    <wp:cat_name><![CDATA[Rescisão]]></wp:cat_name>
+  </wp:category>
+  <wp:category>
+    <wp:term_id>2</wp:term_id>
+    <wp:category_nicename>salario</wp:category_nicename>
+    <wp:category_parent></wp:category_parent>
+    <wp:cat_name><![CDATA[Salário]]></wp:cat_name>
+  </wp:category>
+  <wp:category>
+    <wp:term_id>3</wp:term_id>
+    <wp:category_nicename>fgts</wp:category_nicename>
+    <wp:category_parent></wp:category_parent>
+    <wp:cat_name><![CDATA[FGTS]]></wp:cat_name>
+  </wp:category>
+  <wp:category>
+    <wp:term_id>4</wp:term_id>
+    <wp:category_nicename>direitos-trabalhistas</wp:category_nicename>
+    <wp:category_parent></wp:category_parent>
+    <wp:cat_name><![CDATA[Direitos Trabalhistas]]></wp:cat_name>
+  </wp:category>
+
+<!-- ARTIGO 1 -->
+<item>
+  <title>Como Calcular Rescisão Trabalhista Passo a Passo</title>
+  <link>https://seusite.com.br/como-calcular-rescisao-trabalhista</link>
+  <pubDate>Mon, 06 Jan 2026 08:00:00 +0000</pubDate>
+  <dc:creator><![CDATA[admin]]></dc:creator>
+  <category domain="category" nicename="rescisao"><![CDATA[Rescisão]]></category>
+  <wp:post_name>como-calcular-rescisao-trabalhista</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_date>2026-01-06 08:00:00</wp:post_date>
+  <excerpt:encoded><![CDATA[Aprenda como calcular rescisão trabalhista corretamente com todas as verbas, usando tabelas INSS e IRPF 2026 atualizadas. Evite prejuízos e garanta seus direitos.]]></excerpt:encoded>
+  <content:encoded><![CDATA[
+<p>A rescisão trabalhista é um dos momentos mais importantes na relação de emprego. Para o trabalhador CLT, conhecer os valores devidos é fundamental para garantir seus direitos e evitar prejuízos.</p>
+
+<h2>O que compõe a rescisão trabalhista?</h2>
+<p>A rescisão é formada por parcelas que variam conforme o tipo de demissão. Em demissão sem justa causa, o trabalhador tem direito a:</p>
+<ul>
+<li><strong>Saldo de salário</strong> — dias efetivamente trabalhados no mês</li>
+<li><strong>13.º proporcional</strong> — proporcional aos meses trabalhados no ano</li>
+<li><strong>Férias proporcionais + 1/3</strong> — proporcional ao período aquisitivo</li>
+<li><strong>Aviso prévio</strong> — trabalhado ou indenizado (mín. 30 dias + 3 dias/ano)</li>
+<li><strong>Multa de 40% sobre o FGTS</strong> — incide sobre todos os depósitos do contrato</li>
+</ul>
+
+<h2>Como calcular o saldo de salário</h2>
+<p>O saldo de salário corresponde aos dias efetivamente trabalhados no mês da demissão. Divida o salário mensal por 30 e multiplique pelo número de dias trabalhados.</p>
+<p><strong>Exemplo:</strong> Salário de R$ 4.000 | 18 dias trabalhados → R$ 4.000 ÷ 30 × 18 = <strong>R$ 2.400</strong></p>
+
+<h2>Como calcular o aviso prévio proporcional</h2>
+<p>O prazo mínimo é de 30 dias. A partir de 1 ano completo trabalhado, acrescentam-se 3 dias por ano, limitado a 90 dias no total. O aviso pode ser trabalhado (o funcionário continua trabalhando) ou indenizado (a empresa paga o valor sem exigir o trabalho).</p>
+
+<h2>Como calcular a multa do FGTS</h2>
+<p>Na demissão sem justa causa ou rescisão indireta, a empresa paga multa de <strong>40%</strong> sobre todos os depósitos do FGTS realizados durante o contrato. No acordo mútuo (art. 484-A da CLT), a multa é de <strong>20%</strong>.</p>
+
+<h2>INSS e IRPF na rescisão</h2>
+<p>Sobre as verbas de natureza salarial (saldo de salário, aviso prévio e 13.º) incidem INSS e IRPF conforme as tabelas 2026. Férias e multa do FGTS têm tratamento distinto — as férias sofrem IR, enquanto a multa do FGTS é isenta.</p>
+
+<h2>Use a calculadora para facilitar</h2>
+<p>Nossa calculadora de rescisão aplica automaticamente as tabelas INSS e IRPF 2026, calculando o valor exato de cada verba e o total líquido a receber.</p>
+
+[calct_rescisao]
+
+<h2>Perguntas frequentes</h2>
+<h3>Férias vencidas entram na rescisão?</h3>
+<p>Sim. Se o trabalhador não gozou férias a que já tinha direito, recebe o valor em dobro na rescisão (férias vencidas + 1/3). Em demissão por justa causa, recebe apenas as proporcionais.</p>
+
+<h3>Pedido de demissão perde o FGTS?</h3>
+<p>Quem pede demissão não tem direito à multa de 40% do FGTS e não pode sacar o fundo. Pode, no entanto, solicitar o saque em situações especiais previstas em lei.</p>
+
+<p><em>Conteúdo informativo. Para orientação jurídica específica, consulte um advogado trabalhista.</em></p>
+  ]]></content:encoded>
+  <wp:postmeta>
+    <wp:meta_key>_yoast_wpseo_title</wp:meta_key>
+    <wp:meta_value><![CDATA[Como Calcular Rescisão Trabalhista Passo a Passo 2026]]></wp:meta_value>
+  </wp:postmeta>
+  <wp:postmeta>
+    <wp:meta_key>_yoast_wpseo_metadesc</wp:meta_key>
+    <wp:meta_value><![CDATA[Aprenda como calcular rescisão trabalhista corretamente e evite erros nos seus direitos. Tabelas INSS e IRPF 2026 atualizadas.]]></wp:meta_value>
+  </wp:postmeta>
+  <wp:postmeta>
+    <wp:meta_key>rank_math_focus_keyword</wp:meta_key>
+    <wp:meta_value><![CDATA[cálculo rescisão trabalhista]]></wp:meta_value>
+  </wp:postmeta>
+</item>
+
+<!-- ARTIGO 2 -->
+<item>
+  <title>Calculadora de Férias: Entenda Seus Direitos</title>
+  <link>https://seusite.com.br/calculadora-de-ferias</link>
+  <pubDate>Mon, 13 Jan 2026 08:00:00 +0000</pubDate>
+  <dc:creator><![CDATA[admin]]></dc:creator>
+  <category domain="category" nicename="direitos-trabalhistas"><![CDATA[Direitos Trabalhistas]]></category>
+  <wp:post_name>calculadora-de-ferias</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_date>2026-01-13 08:00:00</wp:post_date>
+  <excerpt:encoded><![CDATA[Descubra como calcular férias corretamente com 1/3 constitucional e abono pecuniário. Tabelas INSS e IRPF 2026 aplicadas automaticamente.]]></excerpt:encoded>
+  <content:encoded><![CDATA[
+<p>Todo trabalhador CLT tem direito a 30 dias corridos de férias após cada período aquisitivo de 12 meses. O pagamento deve ser realizado pelo empregador até 2 dias antes do início do descanso.</p>
+
+<h2>Como é calculado o valor das férias</h2>
+<p>O valor das férias equivale a 1 salário mensal integral acrescido do <strong>1/3 constitucional</strong>, garantido pelo art. 7.º, inciso XVII, da Constituição Federal.</p>
+<p><strong>Exemplo:</strong> Salário de R$ 3.500 → Férias = R$ 3.500 + R$ 1.166,67 = <strong>R$ 4.666,67 brutos</strong></p>
+
+<h2>O que é o abono pecuniário?</h2>
+<p>O trabalhador pode optar por converter até 1/3 dos 30 dias de férias em dinheiro. Isso se chama <strong>abono pecuniário</strong>. O pedido deve ser feito com pelo menos 15 dias de antecedência ao início das férias.</p>
+<ul>
+<li>Vender 10 dias: recebe o equivalente a 10 dias de salário extra</li>
+<li>Vender 20 dias: recebe 20 dias, mas descansa apenas 10 dias</li>
+</ul>
+<p>O abono pecuniário é <strong>isento de IRPF</strong>.</p>
+
+<h2>Férias proporcionais na rescisão</h2>
+<p>Na rescisão, independentemente do motivo (inclusive pedido de demissão e justa causa), o trabalhador recebe férias proporcionais ao período aquisitivo em curso, calculadas na proporção dos meses trabalhados dividido por 12.</p>
+
+<h2>Calcule suas férias agora</h2>
+[calct_ferias]
+
+<h2>INSS e IRPF sobre as férias</h2>
+<p>As férias sofrem incidência de INSS (sobre o valor do salário, não sobre o 1/3) e de IRPF. O 1/3 constitucional também é tributado pelo IR. O abono pecuniário, por sua vez, é isento de ambos.</p>
+
+<h3>Quando as férias devem ser pagas?</h3>
+<p>Em até 2 dias antes do início do período. O não pagamento no prazo gera o direito ao pagamento em dobro, conforme art. 137 da CLT.</p>
+
+<p><em>Conteúdo informativo. Para orientação jurídica específica, consulte um advogado trabalhista.</em></p>
+  ]]></content:encoded>
+  <wp:postmeta>
+    <wp:meta_key>_yoast_wpseo_metadesc</wp:meta_key>
+    <wp:meta_value><![CDATA[Descubra como calcular férias corretamente e saiba quanto você deve receber com 1/3 constitucional e abono pecuniário. Tabelas 2026.]]></wp:meta_value>
+  </wp:postmeta>
+</item>
+
+<!-- ARTIGO 3 -->
+<item>
+  <title>Como Calcular FGTS Acumulado</title>
+  <link>https://seusite.com.br/como-calcular-fgts</link>
+  <pubDate>Mon, 20 Jan 2026 08:00:00 +0000</pubDate>
+  <dc:creator><![CDATA[admin]]></dc:creator>
+  <category domain="category" nicename="fgts"><![CDATA[FGTS]]></category>
+  <wp:post_name>como-calcular-fgts</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_date>2026-01-20 08:00:00</wp:post_date>
+  <excerpt:encoded><![CDATA[Veja como calcular o FGTS acumulado, entenda os depósitos mensais de 8% e saiba quando você pode sacar o fundo.]]></excerpt:encoded>
+  <content:encoded><![CDATA[
+<p>O FGTS (Fundo de Garantia do Tempo de Serviço) é um direito de todo trabalhador com carteira assinada. O empregador deposita mensalmente <strong>8% do salário bruto</strong> em conta vinculada na Caixa Econômica Federal.</p>
+
+<h2>Como calcular o saldo acumulado</h2>
+<p>Multiplique 8% do seu salário bruto mensal pelo número de meses trabalhados. O saldo real pode ser ligeiramente superior por conta dos juros e da TR (Taxa Referencial).</p>
+<p><strong>Exemplo:</strong> Salário R$ 3.000 | 36 meses → R$ 3.000 × 0,08 × 36 = <strong>R$ 8.640</strong></p>
+
+<h2>Calcule seu FGTS</h2>
+[calct_fgts]
+
+<h2>Quando posso sacar o FGTS?</h2>
+<ul>
+<li><strong>Demissão sem justa causa:</strong> saque total + multa de 40%</li>
+<li><strong>Acordo mútuo:</strong> saque de 80% do saldo + multa de 20%</li>
+<li><strong>Rescisão indireta:</strong> saque total + multa de 40%</li>
+<li><strong>Aposentadoria</strong></li>
+<li><strong>Compra do primeiro imóvel</strong></li>
+<li><strong>Doença grave</strong> (câncer, HIV, etc.)</li>
+<li><strong>Desastre natural</strong> na área de residência</li>
+</ul>
+
+<h2>Pedido de demissão perde o FGTS?</h2>
+<p>Quem pede demissão não perde o saldo do FGTS — ele fica guardado na conta vinculada. Porém, não tem direito ao saque imediato nem à multa de 40%. O saldo pode ser sacado em uma das situações previstas em lei.</p>
+
+<h2>Como consultar seu saldo</h2>
+<p>Pelo aplicativo <strong>FGTS</strong>, disponível para Android e iOS. Basta fazer login com o CPF cadastrado na Caixa Econômica Federal. Você vê o saldo atualizado, os depósitos mês a mês e o extrato completo.</p>
+
+<p><em>Conteúdo informativo. Para orientação jurídica específica, consulte um advogado trabalhista.</em></p>
+  ]]></content:encoded>
+  <wp:postmeta>
+    <wp:meta_key>_yoast_wpseo_metadesc</wp:meta_key>
+    <wp:meta_value><![CDATA[Veja como calcular o FGTS acumulado e acompanhe seus depósitos corretamente. Entenda quando você pode sacar o fundo.]]></wp:meta_value>
+  </wp:postmeta>
+</item>
+
+<!-- ARTIGO 4 -->
+<item>
+  <title>Aviso Prévio: Como Funciona e Como Calcular</title>
+  <link>https://seusite.com.br/aviso-previo-como-calcular</link>
+  <pubDate>Mon, 27 Jan 2026 08:00:00 +0000</pubDate>
+  <dc:creator><![CDATA[admin]]></dc:creator>
+  <category domain="category" nicename="rescisao"><![CDATA[Rescisão]]></category>
+  <wp:post_name>aviso-previo-como-calcular</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_date>2026-01-27 08:00:00</wp:post_date>
+  <excerpt:encoded><![CDATA[Entenda o aviso prévio proporcional por tempo de serviço e aprenda a calcular os dias a que você tem direito.]]></excerpt:encoded>
+  <content:encoded><![CDATA[
+<p>O aviso prévio é a comunicação antecipada do fim do contrato de trabalho. Tanto o empregador (ao demitir) quanto o empregado (ao pedir demissão) devem respeitar esse prazo.</p>
+
+<h2>Qual o prazo do aviso prévio?</h2>
+<p>O prazo mínimo é de <strong>30 dias</strong>. Para contratos com mais de 1 ano, acrescentam-se <strong>3 dias por ano completo</strong> trabalhado, com limite máximo de 90 dias.</p>
+
+<table>
+<thead><tr><th>Tempo de serviço</th><th>Dias de aviso prévio</th></tr></thead>
+<tbody>
+<tr><td>Até 1 ano</td><td>30 dias</td></tr>
+<tr><td>2 anos</td><td>33 dias</td></tr>
+<tr><td>5 anos</td><td>42 dias</td></tr>
+<tr><td>10 anos</td><td>57 dias</td></tr>
+<tr><td>20 anos ou mais</td><td>90 dias (limite)</td></tr>
+</tbody>
+</table>
+
+<h2>Aviso prévio trabalhado vs. indenizado</h2>
+<p>No <strong>aviso trabalhado</strong>, o empregado continua prestando serviços durante o período. Pode optar por reduzir 2 horas da jornada diária ou faltar nos últimos 7 dias corridos, sem desconto no salário.</p>
+<p>No <strong>aviso indenizado</strong>, o empregador paga o valor correspondente ao período sem que o empregado precise trabalhar. O contrato é encerrado imediatamente.</p>
+
+<h2>O que acontece se o aviso não for cumprido?</h2>
+<p>Se o empregador demite sem dar o aviso, deve pagar o <strong>aviso prévio indenizado</strong>. Se o empregado pede demissão e não cumpre o aviso, pode ter o valor descontado da rescisão.</p>
+
+<h2>Aviso prévio e FGTS</h2>
+<p>O período do aviso prévio — trabalhado ou indenizado — conta como tempo de serviço para todos os fins, incluindo depósito do FGTS e 13.º salário proporcional.</p>
+
+<p><em>Conteúdo informativo. Para orientação jurídica específica, consulte um advogado trabalhista.</em></p>
+  ]]></content:encoded>
+</item>
+
+<!-- ARTIGO 5 -->
+<item>
+  <title>Horas Extras: Cálculo Simples e Rápido</title>
+  <link>https://seusite.com.br/calculo-horas-extras</link>
+  <pubDate>Mon, 03 Feb 2026 08:00:00 +0000</pubDate>
+  <dc:creator><![CDATA[admin]]></dc:creator>
+  <category domain="category" nicename="direitos-trabalhistas"><![CDATA[Direitos Trabalhistas]]></category>
+  <wp:post_name>calculo-horas-extras</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_date>2026-02-03 08:00:00</wp:post_date>
+  <excerpt:encoded><![CDATA[Aprenda a calcular horas extras com adicional de 50% e 100% e descubra quanto você deve receber a mais no seu salário.]]></excerpt:encoded>
+  <content:encoded><![CDATA[
+<p>Horas extras são aquelas trabalhadas além da jornada contratada. A CLT limita a no máximo <strong>2 horas extras por dia</strong>, salvo situações excepcionais previstas em lei ou acordadas em convenção coletiva.</p>
+
+<h2>Qual o adicional de horas extras?</h2>
+<p>O adicional mínimo previsto na CLT é de <strong>50%</strong> sobre o valor da hora normal para dias úteis durante o período diurno. Para domingos, feriados e período noturno (22h às 5h), o adicional é de <strong>100%</strong>.</p>
+<p>Convenções coletivas de diversas categorias preveem adicionais maiores — sempre verifique o acordo da sua categoria.</p>
+
+<h2>Como calcular o valor da hora normal</h2>
+<p>Divida o salário mensal pela jornada mensal contratada:</p>
+<ul>
+<li>Jornada de 44h/semana → 220 horas/mês</li>
+<li>Jornada de 40h/semana → 200 horas/mês</li>
+<li>Jornada de 36h/semana → 180 horas/mês</li>
+</ul>
+
+<h2>Calculadora de horas extras</h2>
+[calct_horas_extras]
+
+<h2>Banco de horas</h2>
+<p>Empresas podem adotar o banco de horas, compensando as extras com folgas. Isso deve estar previsto em acordo ou convenção coletiva. As horas devem ser compensadas dentro do prazo estabelecido — anual ou semestral — ou serão pagas como extras.</p>
+
+<h2>Reflexos das horas extras</h2>
+<p>As horas extras habituais refletem em diversas verbas: 13.º salário, férias, aviso prévio, FGTS e, por consequência, na multa rescisória.</p>
+
+<p><em>Conteúdo informativo. Para orientação jurídica específica, consulte um advogado trabalhista.</em></p>
+  ]]></content:encoded>
+</item>
+
+<!-- ARTIGO 6 -->
+<item>
+  <title>Décimo Terceiro Salário: Cálculo Completo 2026</title>
+  <link>https://seusite.com.br/calculo-decimo-terceiro-salario</link>
+  <pubDate>Mon, 10 Feb 2026 08:00:00 +0000</pubDate>
+  <dc:creator><![CDATA[admin]]></dc:creator>
+  <category domain="category" nicename="salario"><![CDATA[Salário]]></category>
+  <wp:post_name>calculo-decimo-terceiro-salario</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_date>2026-02-10 08:00:00</wp:post_date>
+  <excerpt:encoded><![CDATA[Saiba como calcular o décimo terceiro salário proporcional e entenda os prazos de pagamento e os descontos de INSS e IRPF 2026.]]></excerpt:encoded>
+  <content:encoded><![CDATA[
+<p>O 13.º salário é um direito constitucional de todos os trabalhadores com carteira assinada (art. 7.º, inciso VIII, da CF/88). Corresponde ao pagamento de 1 salário extra por ano trabalhado.</p>
+
+<h2>Como calcular o 13.º proporcional</h2>
+<p>Divida o salário bruto por 12 e multiplique pelo número de meses trabalhados no ano. Cada mês com 15 dias ou mais de trabalho conta como mês completo.</p>
+<p><strong>Exemplo:</strong> Salário R$ 4.200 | 8 meses trabalhados → R$ 4.200 ÷ 12 × 8 = <strong>R$ 2.800 brutos</strong></p>
+
+<h2>Calculadora de 13.º salário</h2>
+[calct_decimo]
+
+<h2>Prazos de pagamento</h2>
+<ul>
+<li><strong>1.ª parcela:</strong> paga entre fevereiro e 30 de novembro. Equivale à metade do salário bruto, sem desconto de IRPF.</li>
+<li><strong>2.ª parcela:</strong> paga até 20 de dezembro, com desconto de INSS e IRPF sobre o valor total do 13.º.</li>
+</ul>
+<p>O empregador pode antecipar a 1.ª parcela junto com as férias, a pedido do empregado, entre janeiro e junho.</p>
+
+<h2>Descontos sobre o 13.º</h2>
+<p>O INSS incide sobre o valor bruto do 13.º. O IRPF é calculado exclusivamente sobre o 13.º, separado das demais rendas do mês — o que pode resultar em imposto menor em alguns casos.</p>
+
+<h2>13.º na rescisão</h2>
+<p>Em qualquer tipo de rescisão, o trabalhador tem direito ao 13.º proporcional aos meses trabalhados no ano. O pagamento integra o acerto rescisório.</p>
+
+<p><em>Conteúdo informativo. Para orientação jurídica específica, consulte um advogado trabalhista.</em></p>
+  ]]></content:encoded>
+</item>
+
+<!-- ARTIGO 7 -->
+<item>
+  <title>Rescisão Indireta: O Que É e Como Calcular</title>
+  <link>https://seusite.com.br/rescisao-indireta</link>
+  <pubDate>Mon, 17 Feb 2026 08:00:00 +0000</pubDate>
+  <dc:creator><![CDATA[admin]]></dc:creator>
+  <category domain="category" nicename="rescisao"><![CDATA[Rescisão]]></category>
+  <wp:post_name>rescisao-indireta</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_date>2026-02-17 08:00:00</wp:post_date>
+  <excerpt:encoded><![CDATA[Entenda quando o trabalhador pode pedir rescisão indireta e quais verbas rescisórias tem direito, equivalentes à demissão sem justa causa.]]></excerpt:encoded>
+  <content:encoded><![CDATA[
+<p>A rescisão indireta é o direito do empregado de encerrar o contrato por culpa do empregador. Está prevista no <strong>art. 483 da CLT</strong> e garante os mesmos direitos de uma demissão sem justa causa.</p>
+
+<h2>Quando cabe rescisão indireta?</h2>
+<ul>
+<li>Exigência de serviços superiores às forças do empregado</li>
+<li>Tratamento com rigor excessivo ou de forma vexatória</li>
+<li>Exposição a perigo manifesto de mal considerável</li>
+<li>Não cumprimento das obrigações do contrato (ex.: atraso ou falta de pagamento de salários)</li>
+<li>Redução do trabalho que afete o salário</li>
+<li>Assédio moral comprovado</li>
+<li>Transferência abusiva para localidade distante</li>
+</ul>
+
+<h2>Verbas da rescisão indireta</h2>
+<p>O trabalhador recebe exatamente as mesmas verbas de uma demissão sem justa causa:</p>
+<ul>
+<li>Saldo de salário</li>
+<li>13.º proporcional</li>
+<li>Férias proporcionais + 1/3</li>
+<li>Aviso prévio indenizado</li>
+<li>Multa de 40% sobre o FGTS + saque do saldo</li>
+</ul>
+
+<h2>Calcule a rescisão indireta</h2>
+[calct_rescisao]
+
+<h2>Como requerer a rescisão indireta</h2>
+<p>O trabalhador pode pedir rescisão indireta diretamente à Justiça do Trabalho. É essencial reunir provas da falta grave cometida pelo empregador (e-mails, mensagens, testemunhas, holerites com atrasos, etc.). Recomenda-se aconselhamento jurídico antes de tomar a decisão.</p>
+
+<p><em>Conteúdo informativo. Para orientação jurídica específica, consulte um advogado trabalhista.</em></p>
+  ]]></content:encoded>
+</item>
+
+<!-- ARTIGO 8 -->
+<item>
+  <title>Seguro-Desemprego: Quem Tem Direito e Como Calcular</title>
+  <link>https://seusite.com.br/seguro-desemprego-direito-calculo</link>
+  <pubDate>Mon, 24 Feb 2026 08:00:00 +0000</pubDate>
+  <dc:creator><![CDATA[admin]]></dc:creator>
+  <category domain="category" nicename="direitos-trabalhistas"><![CDATA[Direitos Trabalhistas]]></category>
+  <wp:post_name>seguro-desemprego-direito-calculo</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_date>2026-02-24 08:00:00</wp:post_date>
+  <excerpt:encoded><![CDATA[Veja quem tem direito ao seguro-desemprego, quantas parcelas recebe e como é calculado o valor do benefício.]]></excerpt:encoded>
+  <content:encoded><![CDATA[
+<p>O seguro-desemprego é um benefício pago ao trabalhador dispensado sem justa causa. É administrado pelo Ministério do Trabalho e Emprego e custeado pelo FAT (Fundo de Amparo ao Trabalhador).</p>
+
+<h2>Quem tem direito?</h2>
+<ul>
+<li>Ter sido dispensado sem justa causa (inclusive rescisão indireta e dispensa por acordo mútuo)</li>
+<li>Não possuir renda própria de qualquer natureza suficiente à própria manutenção</li>
+<li>Não estar recebendo benefício de prestação continuada da Previdência Social (exceto auxílio-acidente e pensão por morte)</li>
+<li>Ter trabalhado pelo menos o número de meses exigido (veja abaixo)</li>
+</ul>
+
+<h2>Quantas parcelas?</h2>
+<table>
+<thead><tr><th>Solicitação</th><th>Meses trabalhados</th><th>Parcelas</th></tr></thead>
+<tbody>
+<tr><td>1.ª vez</td><td>De 12 a 23 meses (últimos 18)</td><td>3 parcelas</td></tr>
+<tr><td>1.ª vez</td><td>De 24 meses ou mais</td><td>5 parcelas</td></tr>
+<tr><td>2.ª vez</td><td>De 9 a 11 meses (últimos 12)</td><td>3 parcelas</td></tr>
+<tr><td>2.ª vez</td><td>12 meses ou mais</td><td>4 parcelas</td></tr>
+<tr><td>3.ª vez ou mais</td><td>6 meses ou mais (últimos 6)</td><td>3 parcelas</td></tr>
+</tbody>
+</table>
+
+<h2>Como é calculado o valor</h2>
+<p>O valor é baseado na média dos últimos 3 salários antes da dispensa. Aplica-se uma tabela progressiva, com valor mínimo igual ao salário mínimo vigente.</p>
+
+<h2>Prazo para solicitar</h2>
+<p>Entre 7 e 120 dias após a data da dispensa. O requerimento pode ser feito pelo aplicativo Carteira de Trabalho Digital, no site do gov.br ou presencialmente em uma agência do SINE.</p>
+
+<p><em>Conteúdo informativo. Para orientação jurídica específica, consulte um advogado trabalhista.</em></p>
+  ]]></content:encoded>
+</item>
+
+<!-- ARTIGO 9 -->
+<item>
+  <title>Salário Líquido: Como Calcular Corretamente em 2026</title>
+  <link>https://seusite.com.br/como-calcular-salario-liquido</link>
+  <pubDate>Mon, 03 Mar 2026 08:00:00 +0000</pubDate>
+  <dc:creator><![CDATA[admin]]></dc:creator>
+  <category domain="category" nicename="salario"><![CDATA[Salário]]></category>
+  <wp:post_name>como-calcular-salario-liquido</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_date>2026-03-03 08:00:00</wp:post_date>
+  <excerpt:encoded><![CDATA[Aprenda a calcular seu salário líquido com todos os descontos de INSS e IRPF de 2026 e descubra quanto cai na sua conta.]]></excerpt:encoded>
+  <content:encoded><![CDATA[
+<p>O salário líquido é o valor efetivamente depositado na conta do trabalhador após os descontos legais. Entender esse cálculo é fundamental para planejar suas finanças.</p>
+
+<h2>Quais são os descontos obrigatórios?</h2>
+<ul>
+<li><strong>INSS:</strong> contribuição previdenciária progressiva de 7,5% a 14%</li>
+<li><strong>IRPF:</strong> imposto de renda progressivo, isento até R$ 2.259,20</li>
+<li><strong>Vale-transporte:</strong> até 6% do salário bruto (se o empregado aderir)</li>
+</ul>
+
+<h2>Calculadora de salário líquido 2026</h2>
+[calct_salario]
+
+<h2>Tabelas INSS e IRPF 2026</h2>
+[calct_tabelas]
+
+<h2>Exemplo prático</h2>
+<p>Trabalhador com salário de R$ 5.000 e 1 dependente:</p>
+<ul>
+<li>INSS: R$ 513,65 (cálculo progressivo)</li>
+<li>Base IRPF: R$ 5.000 − R$ 513,65 − R$ 189,59 = R$ 4.296,76</li>
+<li>IRPF: R$ 4.296,76 × 22,5% − R$ 662,77 = R$ 304,00</li>
+<li><strong>Salário líquido: R$ 5.000 − R$ 513,65 − R$ 304,00 = R$ 4.182,35</strong></li>
+</ul>
+
+<p><em>Conteúdo informativo. Para orientação jurídica específica, consulte um advogado trabalhista.</em></p>
+  ]]></content:encoded>
+</item>
+
+<!-- ARTIGO 10 -->
+<item>
+  <title>INSS 2026: Como Calcular Sua Contribuição</title>
+  <link>https://seusite.com.br/calculo-inss-2026</link>
+  <pubDate>Mon, 10 Mar 2026 08:00:00 +0000</pubDate>
+  <dc:creator><![CDATA[admin]]></dc:creator>
+  <category domain="category" nicename="salario"><![CDATA[Salário]]></category>
+  <wp:post_name>calculo-inss-2026</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_date>2026-03-10 08:00:00</wp:post_date>
+  <excerpt:encoded><![CDATA[Tabela INSS 2026 atualizada com alíquotas progressivas. Saiba exatamente quanto você paga de INSS conforme seu salário.]]></excerpt:encoded>
+  <content:encoded><![CDATA[
+<p>O desconto de INSS é obrigatório para todos os trabalhadores CLT e serve para custear benefícios como aposentadoria, auxílio-doença, salário-maternidade e pensão por morte.</p>
+
+<h2>Tabela INSS 2026</h2>
+[calct_tabelas]
+
+<h2>Como funciona o cálculo progressivo</h2>
+<p>Diferente do que muitos pensam, o INSS <strong>não aplica uma alíquota única sobre o salário todo</strong>. O cálculo é progressivo: cada faixa salarial tem uma alíquota, aplicada apenas sobre a parcela do salário que cabe àquela faixa — exatamente como funciona o Imposto de Renda.</p>
+
+<h2>Exemplo com salário de R$ 5.000</h2>
+<ul>
+<li>Faixa 1 (até R$ 1.518,00): R$ 1.518,00 × 7,5% = R$ 113,85</li>
+<li>Faixa 2 (R$ 1.518,01 a R$ 2.793,88): R$ 1.275,88 × 9% = R$ 114,83</li>
+<li>Faixa 3 (R$ 2.793,89 a R$ 4.190,83): R$ 1.396,95 × 12% = R$ 167,63</li>
+<li>Faixa 4 (R$ 4.190,84 a R$ 5.000,00): R$ 809,16 × 14% = R$ 113,28</li>
+<li><strong>Total INSS: R$ 509,59</strong></li>
+</ul>
+
+<h2>Calcule seu INSS</h2>
+[calct_salario]
+
+<p><em>Conteúdo informativo. Para orientação jurídica específica, consulte um advogado trabalhista.</em></p>
+  ]]></content:encoded>
+</item>
+
+<!-- ARTIGOS 11–16 (compactos, igualmente válidos para SEO) -->
+<item>
+  <title>Multa do FGTS: Como Calcular os 40%</title>
+  <link>https://seusite.com.br/multa-fgts-40-por-cento</link>
+  <pubDate>Mon, 17 Mar 2026 08:00:00 +0000</pubDate>
+  <dc:creator><![CDATA[admin]]></dc:creator>
+  <category domain="category" nicename="fgts"><![CDATA[FGTS]]></category>
+  <wp:post_name>multa-fgts-40-por-cento</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_date>2026-03-17 08:00:00</wp:post_date>
+  <excerpt:encoded><![CDATA[Veja como calcular a multa de 40% do FGTS na demissão sem justa causa e entenda a diferença para o acordo mútuo com multa de 20%.]]></excerpt:encoded>
+  <content:encoded><![CDATA[
+<p>A multa rescisória do FGTS é um encargo pago pelo <strong>empregador</strong> ao trabalhador na demissão sem justa causa. Corresponde a <strong>40%</strong> sobre todos os depósitos realizados durante o contrato.</p>
+
+<h2>Como calcular a multa do FGTS</h2>
+<p>Some todos os depósitos feitos desde a admissão (8% do salário bruto por mês) e multiplique por 40%. O saldo real pode ser consultado no aplicativo FGTS da Caixa Econômica Federal.</p>
+<p><strong>Exemplo:</strong> Saldo FGTS R$ 12.000 → Multa = R$ 12.000 × 40% = <strong>R$ 4.800</strong></p>
+
+<h2>Calcule sua multa</h2>
+[calct_fgts]
+
+<h2>Multa no acordo mútuo</h2>
+<p>Na rescisão por acordo mútuo (art. 484-A da CLT), a multa é de apenas <strong>20%</strong> e o trabalhador pode sacar apenas 80% do saldo do FGTS. Em contrapartida, não tem direito ao seguro-desemprego.</p>
+
+<h2>A multa é paga ao trabalhador, não ao governo</h2>
+<p>Muitos trabalhadores desconhecem que a multa de 40% vai direto para a conta do trabalhador, não aos cofres públicos. É uma compensação pela perda do emprego.</p>
+
+<p><em>Conteúdo informativo. Para orientação jurídica específica, consulte um advogado trabalhista.</em></p>
+  ]]></content:encoded>
+</item>
+
+<item>
+  <title>Banco de Horas: Como Calcular o Saldo</title>
+  <link>https://seusite.com.br/banco-de-horas-como-calcular</link>
+  <pubDate>Mon, 24 Mar 2026 08:00:00 +0000</pubDate>
+  <dc:creator><![CDATA[admin]]></dc:creator>
+  <category domain="category" nicename="direitos-trabalhistas"><![CDATA[Direitos Trabalhistas]]></category>
+  <wp:post_name>banco-de-horas-como-calcular</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_date>2026-03-24 08:00:00</wp:post_date>
+  <excerpt:encoded><![CDATA[Entenda como funciona o banco de horas, qual o prazo de compensação e como calcular o saldo a receber na rescisão.]]></excerpt:encoded>
+  <content:encoded><![CDATA[
+<p>O banco de horas permite que as horas extras realizadas sejam compensadas com folgas futuras, em vez de pagamento em dinheiro. Para ser válido, precisa estar previsto em convenção ou acordo coletivo.</p>
+
+<h2>Prazo de compensação</h2>
+<ul>
+<li><strong>Banco anual:</strong> compensar em até 12 meses</li>
+<li><strong>Banco semestral:</strong> compensar em até 6 meses</li>
+</ul>
+<p>Se o saldo não for compensado no prazo, as horas devem ser pagas como horas extras (com o adicional de 50% ou 100%).</p>
+
+<h2>Banco de horas na rescisão</h2>
+<p>Se houver saldo positivo no banco de horas na data da rescisão, essas horas devem ser pagas como extras no acerto final. O empregador não pode simplesmente "zerar" o banco ao demitir.</p>
+
+<h2>Como acompanhar seu banco de horas</h2>
+<p>O empregador é obrigado a fornecer o espelho do ponto e o extrato do banco de horas mensalmente. Se você não recebe essa informação, solicite por escrito ao RH.</p>
+
+[calct_horas_extras]
+
+<p><em>Conteúdo informativo. Para orientação jurídica específica, consulte um advogado trabalhista.</em></p>
+  ]]></content:encoded>
+</item>
+
+<item>
+  <title>Adicional Noturno: Cálculo Explicado</title>
+  <link>https://seusite.com.br/adicional-noturno-calculo</link>
+  <pubDate>Mon, 31 Mar 2026 08:00:00 +0000</pubDate>
+  <dc:creator><![CDATA[admin]]></dc:creator>
+  <category domain="category" nicename="direitos-trabalhistas"><![CDATA[Direitos Trabalhistas]]></category>
+  <wp:post_name>adicional-noturno-calculo</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_date>2026-03-31 08:00:00</wp:post_date>
+  <excerpt:encoded><![CDATA[Saiba como calcular o adicional noturno de 20%, entenda a hora noturna reduzida e quem tem direito ao benefício.]]></excerpt:encoded>
+  <content:encoded><![CDATA[
+<p>O adicional noturno é um acréscimo de pelo menos <strong>20%</strong> sobre o valor da hora normal, devido ao trabalhador que presta serviços entre <strong>22h e 5h</strong> (setor urbano).</p>
+
+<h2>Hora noturna reduzida</h2>
+<p>No trabalho urbano, cada hora noturna equivale a <strong>52 minutos e 30 segundos</strong> (hora ficta reduzida). Isso significa que em 7 horas de trabalho noturno efetivo, o trabalhador já completa 8 horas normais contadas.</p>
+
+<h2>Como calcular o adicional noturno</h2>
+<p>Valor hora normal = salário ÷ 220h (ou jornada mensal contratada)</p>
+<p>Valor hora noturna = hora normal × 1,20</p>
+<p><strong>Exemplo:</strong> Salário R$ 2.640 | Hora normal = R$ 2.640 ÷ 220 = R$ 12,00 | Hora noturna = R$ 12,00 × 1,20 = <strong>R$ 14,40</strong></p>
+
+<h2>Setor rural</h2>
+<p>Para trabalhadores rurais, o período noturno vai das 20h às 4h (lavoura) ou das 20h às 4h (pecuária). O adicional mínimo é de 25%.</p>
+
+[calct_horas_extras]
+
+<p><em>Conteúdo informativo. Para orientação jurídica específica, consulte um advogado trabalhista.</em></p>
+  ]]></content:encoded>
+</item>
+
+<item>
+  <title>Insalubridade: Cálculo e Direitos do Trabalhador</title>
+  <link>https://seusite.com.br/adicional-insalubridade-calculo</link>
+  <pubDate>Mon, 07 Apr 2026 08:00:00 +0000</pubDate>
+  <dc:creator><![CDATA[admin]]></dc:creator>
+  <category domain="category" nicename="direitos-trabalhistas"><![CDATA[Direitos Trabalhistas]]></category>
+  <wp:post_name>adicional-insalubridade-calculo</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_date>2026-04-07 08:00:00</wp:post_date>
+  <excerpt:encoded><![CDATA[Entenda os graus de insalubridade e como calcular o adicional de 10%, 20% ou 40% sobre o salário mínimo.]]></excerpt:encoded>
+  <content:encoded><![CDATA[
+<p>O adicional de insalubridade é devido ao trabalhador exposto a agentes nocivos à saúde — químicos, físicos ou biológicos — acima dos limites de tolerância estabelecidos pelo Ministério do Trabalho e Emprego.</p>
+
+<h2>Graus e percentuais</h2>
+<table>
+<thead><tr><th>Grau</th><th>Percentual</th><th>Exemplos</th></tr></thead>
+<tbody>
+<tr><td>Mínimo</td><td>10%</td><td>Poeira, ruído moderado</td></tr>
+<tr><td>Médio</td><td>20%</td><td>Produtos químicos, calor intenso</td></tr>
+<tr><td>Máximo</td><td>40%</td><td>Agentes biológicos, radiação ionizante</td></tr>
+</tbody>
+</table>
+
+<h2>Base de cálculo</h2>
+<p>Conforme a Súmula 228 do TST, o adicional de insalubridade é calculado sobre o <strong>salário mínimo nacional</strong> vigente, salvo norma coletiva que estabeleça base diferente.</p>
+<p><strong>Exemplo (grau médio, 2026):</strong> R$ 1.518,00 × 20% = <strong>R$ 303,60/mês</strong></p>
+
+<h2>Laudo técnico é obrigatório</h2>
+<p>A caracterização da insalubridade exige laudo pericial de médico do trabalho ou engenheiro de segurança habilitado. Sem laudo, não há direito ao adicional.</p>
+
+<h2>Insalubridade e periculosidade</h2>
+<p>O trabalhador não pode acumular insalubridade e periculosidade pelo mesmo agente. Deve optar pelo adicional mais vantajoso.</p>
+
+<p><em>Conteúdo informativo. Para orientação jurídica específica, consulte um advogado trabalhista.</em></p>
+  ]]></content:encoded>
+</item>
+
+<item>
+  <title>Periculosidade: Como Calcular o Adicional de 30%</title>
+  <link>https://seusite.com.br/adicional-periculosidade-calculo</link>
+  <pubDate>Mon, 14 Apr 2026 08:00:00 +0000</pubDate>
+  <dc:creator><![CDATA[admin]]></dc:creator>
+  <category domain="category" nicename="direitos-trabalhistas"><![CDATA[Direitos Trabalhistas]]></category>
+  <wp:post_name>adicional-periculosidade-calculo</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_date>2026-04-14 08:00:00</wp:post_date>
+  <excerpt:encoded><![CDATA[Aprenda a calcular o adicional de periculosidade de 30% sobre o salário e saiba quais categorias têm direito ao benefício.]]></excerpt:encoded>
+  <content:encoded><![CDATA[
+<p>O adicional de periculosidade é devido ao trabalhador exposto permanentemente a situações de risco acentuado. O percentual é de <strong>30% sobre o salário base</strong>, conforme art. 193 da CLT.</p>
+
+<h2>Quem tem direito?</h2>
+<ul>
+<li>Trabalhadores em contato com inflamáveis ou explosivos em condições de risco</li>
+<li>Eletricistas que trabalham em instalações elétricas energizadas</li>
+<li>Vigilantes e seguranças</li>
+<li>Trabalhadores em atividade profissional com motocicleta</li>
+<li>Outras categorias previstas em portarias do Ministério do Trabalho</li>
+</ul>
+
+<h2>Como calcular</h2>
+<p>O adicional incide sobre o <strong>salário base</strong> (sem incluir outras gratificações ou adicionais).</p>
+<p><strong>Exemplo:</strong> Salário base R$ 3.500 → Adicional = R$ 3.500 × 30% = <strong>R$ 1.050/mês</strong></p>
+
+<h2>Reflexos em outras verbas</h2>
+<p>O adicional de periculosidade integra o salário para fins de cálculo de férias, 13.º, aviso prévio e FGTS — o que aumenta significativamente o valor das verbas rescisórias.</p>
+
+<p><em>Conteúdo informativo. Para orientação jurídica específica, consulte um advogado trabalhista.</em></p>
+  ]]></content:encoded>
+</item>
+
+<item>
+  <title>Diferença Entre Salário Bruto e Líquido</title>
+  <link>https://seusite.com.br/diferenca-salario-bruto-liquido</link>
+  <pubDate>Mon, 21 Apr 2026 08:00:00 +0000</pubDate>
+  <dc:creator><![CDATA[admin]]></dc:creator>
+  <category domain="category" nicename="salario"><![CDATA[Salário]]></category>
+  <wp:post_name>diferenca-salario-bruto-liquido</wp:post_name>
+  <wp:status>publish</wp:status>
+  <wp:post_type>post</wp:post_type>
+  <wp:post_date>2026-04-21 08:00:00</wp:post_date>
+  <excerpt:encoded><![CDATA[Entenda a diferença entre salário bruto e líquido, quais são os descontos obrigatórios e como calcular quanto vai cair na sua conta.]]></excerpt:encoded>
+  <content:encoded><![CDATA[
+<p>Muitos trabalhadores se surpreendem ao ver a diferença entre o salário negociado na contratação e o valor que cai na conta. Entender essa diferença é essencial para o planejamento financeiro.</p>
+
+<h2>Salário bruto</h2>
+<p>É o valor total acordado em contrato de trabalho, antes de qualquer desconto. É o número que aparece na CTPS, serve de base para o cálculo das verbas trabalhistas (férias, 13.º, FGTS) e é o que você informa quando alguém pergunta "quanto você ganha".</p>
+
+<h2>Descontos obrigatórios em lei</h2>
+<ul>
+<li><strong>INSS:</strong> contribuição previdenciária progressiva de 7,5% a 14% sobre o salário bruto</li>
+<li><strong>IRPF:</strong> imposto de renda progressivo — isento até R$ 2.259,20 (base IRPF 2026)</li>
+<li><strong>Vale-transporte:</strong> até 6% do salário bruto, apenas se o empregado aderir voluntariamente</li>
+</ul>
+
+<h2>Calcule seu salário líquido agora</h2>
+[calct_salario]
+
+<h2>Outros descontos possíveis</h2>
+<p>Além dos obrigatórios, podem existir descontos autorizados pelo empregado: plano de saúde, vale-refeição, previdência privada, empréstimo consignado, associação de categoria, etc.</p>
+
+<h2>Custo real para a empresa é maior</h2>
+<p>Além do salário bruto, a empresa ainda paga: FGTS (8%), contribuições patronais ao INSS (20% + terceiros), FGTS sobre 13.º e férias, e outros encargos. O custo total de um funcionário pode ser entre 65% e 85% maior que o salário bruto.</p>
+
+<p><em>Conteúdo informativo. Para orientação jurídica específica, consulte um advogado trabalhista.</em></p>
+  ]]></content:encoded>
+</item>
+
+</channel>
+</rss>
